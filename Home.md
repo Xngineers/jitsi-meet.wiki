@@ -1,9 +1,10 @@
 # Jitsi Install Steps 
 
-Emrah has an installer here which does not use containers. (Installs both Jitsi and Jibri)
+### Emrah has an installer here which does not use containers. (Installs both Jitsi and Jibri)
 https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
 Will not install on smaller than 2xlarge instance unless script memory limit is adjusted.
 
+#### Instructions
 ```
 wget -O jitsi-jibri-installer https://raw.githubusercontent.com/emrahcom/emrah-tools/main/jitsi/installer/jibri/jitsi-jibri-installer
 
