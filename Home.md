@@ -1,8 +1,10 @@
 # Jitsi Install Steps (Jitsi, Jibri, Grafana Stats)
 
-### Emrah has an installer here which does not use containers. (Installs both Jitsi and Jibri)
+### Based on Emrah's installer which does not use containers. (Installs both Jitsi and Jibri)
 
 https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
+
+## Instructions
 
 ### AWS
 Start with custom AMI named "Ubuntu 20.04" (Ubuntu_20.04_ssh-keys_snd-aloop_Jitsi-installer)
