@@ -19,9 +19,7 @@ chmod +x dropbox_uploader.sh
 chmod +x jitsi-recording-service.sh
 chmod +x jitsi_uploader.sh
 ```
-Modify `/usr/local/bin/jitsi-recording-service.sh`
-
-Add AWS credentials (Found on Ubuntu 20.04 AMI in `/home/ubuntu/scripts/AWS-S3-credentials.txt`)
+Modify `/usr/local/bin/jitsi-recording-service.sh` to add AWS credentials (Found on Ubuntu 20.04 AMI in `/home/ubuntu/scripts/AWS-S3-credentials.txt`)
 Replace `<AWS CREDENTIALS>` line with credentials (4 lines).
 
 ### Dropbox
