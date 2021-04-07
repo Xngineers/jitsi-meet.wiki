@@ -39,6 +39,7 @@ sudo mv /home/ubuntu/jitsi-meet /usr/share/
 cd
 git clone git@github.com:switnet-ltd/quick-jibri-installer.git
 cd quick-jibri-installer
+sudo bash grafana.sh
 ```
 At some point the script will stop. Hit 'q' to continue.
 Copy the admin password and URL for the dashboard.
