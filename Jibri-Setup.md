@@ -1,4 +1,8 @@
 ### Jibri
+
+```
+sudo -i
+```
     
 Modify `/etc/jitsi/jibri/jibri.conf`
 ```
@@ -7,7 +11,6 @@ finalize-script = "/usr/local/bin/jitsi_uploader.sh"
 
 Add scripts for processing files
 ```
-sudo -i
 cd /usr/local/bin
 wget https://raw.githubusercontent.com/jpkelly/emrah-buster-templates/master/machines/eb-jibri-template/usr/local/bin/dropbox_uploader.sh
 wget https://raw.githubusercontent.com/jpkelly/emrah-buster-templates/master/machines/eb-jibri-template/usr/local/bin/jitsi-recording-service.sh
