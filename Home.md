@@ -1,5 +1,15 @@
-# Jitsi Install Steps
+# Jitsi Install Steps 
 
+Emrah has an installer here which does not use containers
+https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
+
+
+`wget -O jitsi-jibri-installer https://raw.githubusercontent.com/emrahcom/emrah-tools/main/jitsi/installer/jibri/jitsi-jibri-installer`
+
+`export JITSI_HOST=jitsi.yourdomain.com`
+`export TURN_HOST=turn.yourdomain.com`
+
+`bash jitsi-jibri-installer`
 https://community.jitsi.org/t/tutorial-how-to-install-the-new-jibri/88861
 
 https://github.com/switnet-ltd/quick-jibri-installer
