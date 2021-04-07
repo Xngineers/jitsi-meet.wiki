@@ -34,6 +34,3 @@ unzip awscliv2.zip
 ./aws/install  
 ```
 
-
-The following files need to be in /usr/local/bin (?)
-https://github.com/jpkelly/emrah-buster-templates/tree/master/machines/eb-jibri-template/usr/local/bin
