@@ -20,7 +20,7 @@ chmod +x jitsi-recording-service.sh
 chmod +x jitsi_uploader.sh
 ```
 Modify `/usr/local/bin/jitsi-recording-service.sh`
-Add AWS credentials (Found on AMI in `/home/ubuntu/scripts/`)
+Add AWS credentials (Found on Ubuntu 20.04 AMI in `/home/ubuntu/scripts/AWS-S3-credentials.txt`)
 
 ### Dropbox
 https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web-integrations
