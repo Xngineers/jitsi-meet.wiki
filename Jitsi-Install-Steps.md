@@ -41,7 +41,8 @@ cd quick-jibri-installer
 sudo bash grafana.sh
 ```
 At some point the script will stop. Hit 'q' to continue.
-Copy the admin password and URL for the dashboard.
+
+When done, copy the admin password and URL for the dashboard.
 
 
 ### Some links...
