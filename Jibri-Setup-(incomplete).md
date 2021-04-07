@@ -4,6 +4,8 @@ Modify `/etc/jitsi/jibri/jibri.conf`
 ```
 finalize-script = "/usr/local/bin/jitsi_uploader.sh"
 ```
+
+Add scripts for processing files
 ```
 sudo -i
 cd /usr/local/bin
