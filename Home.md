@@ -7,8 +7,8 @@ https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
 ## Instructions
 
 ### AWS
-Start with custom AMI named "Ubuntu 20.04" (Ubuntu_20.04_ssh-keys_snd-aloop_Jitsi-installer)
-Will not install on smaller than 2xlarge instance unless script memory limit is adjusted.
+Start with custom AMI named "Ubuntu 20.04" (Ubuntu_20.04_ssh-keys_snd-aloop_Jitsi-installer).
+The installer will not run on smaller than 2xlarge instance unless script memory limit is adjusted.
 
 ### Install Jitsi with Jibri
 Web server FQDN, and TURN server FQDN must have DNS entries to point to IP address of the AWS instance.
