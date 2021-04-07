@@ -34,7 +34,7 @@ sudo mv /home/ubuntu/jitsi-meet /usr/share/
 ```
 
 ### Install Grafana dashboard
-
+From https://github.com/switnet-ltd/quick-jibri-installer
 ```
 cd
 git clone git@github.com:switnet-ltd/quick-jibri-installer.git
