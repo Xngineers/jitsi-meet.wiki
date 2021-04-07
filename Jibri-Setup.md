@@ -4,7 +4,7 @@
 sudo -i
 ```
     
-Modify `/etc/jitsi/jibri/jibri.conf`
+Modify `/etc/jitsi/jibri/jibri.conf` (~line 6)
 ```
 finalize-script = "/usr/local/bin/jitsi_uploader.sh"
 ```
