@@ -5,7 +5,6 @@
 https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
 Will not install on smaller than 2xlarge instance unless script memory limit is adjusted.
 
-#### Instructions
 Web server FQDN, and TURN server FQDN must have DNS entries to point to IP address of the AWS instance.
 ```
 sudo -i
