@@ -21,7 +21,7 @@ bash jitsi-jibri-installer
 
 ### Web interface branding for Vevomo
 
-`exit` to Ubuntu user (not root)`
+`exit` to Ubuntu user (don't run as root)
 ```
 cd
 git clone git@github.com:Vevomo/jitsi-meet.git
