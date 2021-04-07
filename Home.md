@@ -1,7 +1,7 @@
 # Jitsi Install Steps (Jitsi, Jibri, Grafana Stats)
 
 ### Emrah has an installer here which does not use containers. (Installs both Jitsi and Jibri)
-https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
+[https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri](https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri)
 Will not install on smaller than 2xlarge instance unless script memory limit is adjusted.
 
 #### Instructions
