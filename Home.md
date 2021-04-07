@@ -4,6 +4,8 @@
 
 https://github.com/emrahcom/emrah-tools/tree/main/jitsi/installer/jibri
 
+### AWS
+Start with custom AMI named "Ubuntu 20.04" (Ubuntu_20.04_ssh-keys_snd-aloop_Jitsi-installer)
 Will not install on smaller than 2xlarge instance unless script memory limit is adjusted.
 
 ### Install Jitsi with Jibri
