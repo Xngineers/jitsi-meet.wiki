@@ -17,6 +17,22 @@ export TURN_HOST=turn.yourdomain.com
 
 bash jitsi-jibri-installer
 ```
+
+### Web interface branding for Vevomo
+
+`exit` to Ubuntu user (not root)`
+```
+cd
+git clone git@github.com:Vevomo/jitsi-meet.git
+cd /home/ubuntu/jitsi-meet
+npm install
+make
+cd
+sudo mv /usr/share/jitsi-meet /usr/share/jitsi-meet.bak
+sudo mv /home/ubuntu/jitsi-meet /usr/share/
+```
+
+
 https://community.jitsi.org/t/tutorial-how-to-install-the-new-jibri/88861
 
 https://github.com/switnet-ltd/quick-jibri-installer
