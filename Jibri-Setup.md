@@ -19,7 +19,8 @@ chmod +x dropbox_uploader.sh
 chmod +x jitsi-recording-service.sh
 chmod +x jitsi_uploader.sh
 ```
-Note jitsi-recording-service.sh needs AWS credentials added
+Modify `/usr/local/bin/jitsi-recording-service.sh`
+Add AWS credentials (Found on AMI in `/home/ubuntu/scripts/`)
 
 ### Dropbox
 https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web-integrations
