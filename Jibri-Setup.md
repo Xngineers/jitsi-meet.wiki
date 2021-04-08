@@ -1,5 +1,5 @@
 ### Jitsi-Meet
-To fix lobby enabled breaks recording functionality add to `/etc/prosody/conf.avail/meet.domain.com` (In guest virtual host section)
+To fix lobby enabled breaks recording functionality add to `/etc/prosody/conf.avail/meet.domain.com` (In main virtual host section)
 ```
 muc_lobby_whitelist = { "recorder.meet.domain.com" }
 ```
