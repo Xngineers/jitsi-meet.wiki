@@ -28,7 +28,8 @@ bash jitsi-jibri-installer
 
 `exit` to Ubuntu user (don't run as root)
 
-Note script will pause for a long time with message `Browserslist: caniuse-lite is outdated. Please run next command 'npm update'` Please wait for script to continue.
+Note script will pause for a long time with message `Browserslist: caniuse-lite is outdated. Please run next command 'npm update'` 
+Please wait for script to continue.
 
 ```
 cd
