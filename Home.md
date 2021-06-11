@@ -41,6 +41,7 @@ make
 cd
 sudo mv /usr/share/jitsi-meet /usr/share/jitsi-meet.bak
 sudo mv /home/ubuntu/jitsi-meet /usr/share/
+sudo cp -aR /usr/share/jitsi-meet.bak/prosody-plugins /usr/share/jitsi-meet/
 ```
 
 ### Install Grafana dashboard
