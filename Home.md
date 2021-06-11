@@ -17,7 +17,7 @@ sudo -i
 
 wget -O jitsi-jibri-installer https://raw.githubusercontent.com/emrahcom/emrah-tools/main/jitsi/installer/jibri/jitsi-jibri-installer
 
-export JITSI_HOST=jitsi.yourdomain.com
+export JITSI_HOST=meet.yourdomain.com
 export TURN_HOST=turn.yourdomain.com
 
 bash jitsi-jibri-installer
